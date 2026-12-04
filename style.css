@@ -1,0 +1,60 @@
+/* --- Structure générale --- */
+body {
+  margin: 0;
+  background: #f2f6fa;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+h1 {
+  color: #1f4e79;
+  text-align: center;
+}
+
+/* --- Formulaire d'ajout --- */
+.formulaire {
+  display: flex;
+  gap: 8px;
+}
+
+#nouvelle-tache {
+  flex: 1;
+  padding: 8px;
+}
+
+#btn-ajouter {
+  padding: 8px 16px;
+  border: none;
+  background: #2e7d32;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* --- Liste et états des tâches --- */
+#liste-taches {
+  padding: 0;
+  list-style: none;
+}
+
+.tache {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.terminee {
+  color: #888;
+  text-decoration: line-through;
+}
+
+#compteur {
+  color: #555;
+  font-size: 14px;
+}
